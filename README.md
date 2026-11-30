@@ -1,24 +1,25 @@
 # Traffic log: hawkaiglai/tanos
 
-Updated 2026-11-23. 90 days logged, 2026-08-06 to 2026-11-22. Not logged: 2026-08-20 to 2026-09-07. 26 early days were copied from screenshots (see the source column).
+Updated 2026-11-30. 97 days logged, 2026-08-06 to 2026-11-29. Not logged: 2026-08-20 to 2026-09-07. 26 early days were copied from screenshots (see the source column).
 
 ## Trend
 
 One character per week, oldest first, starting with the week of 2026-08-03. Height is the average per logged day, scaled to the busiest week in each row; a dot means no data.
 
 ```
-Clones  ▂▁▁··▂▂▃▆▂█▃▂▂▇▆
-Views   █▁▂··▁▁▄▃▂▂▂▄▁▂▂
+Clones  ▂▁▁··▂▂▃▆▂█▃▂▂▇▆▅
+Views   █▁▂··▁▁▄▃▂▂▂▄▁▂▂▂
 ```
 
-- Last 28 days (2026-10-26 to 2026-11-22): 52 clones (1.86/day), 18 views (0.64/day), 28 of 28 days logged
-- Previous 28 days (2026-09-28 to 2026-10-25): 61 clones (2.18/day), 18 views (0.64/day), 28 of 28 days logged
-- All logged days: 125 clones, 68 views over 90 days
+- Last 28 days (2026-11-02 to 2026-11-29): 63 clones (2.25/day), 8 views (0.29/day), 28 of 28 days logged
+- Previous 28 days (2026-10-05 to 2026-11-01): 45 clones (1.61/day), 25 views (0.89/day), 28 of 28 days logged
+- All logged days: 141 clones, 73 views over 97 days
 
 ## Weekly totals
 
 | Week of | Days logged | Clones | Cloners† | Views | Visitors† |
 |---|---|---|---|---|---|
+| 2026-11-23 | 7/7 | 16 | 14 | 5 | 2 |
 | 2026-11-16 | 7/7 | 19 | 14 | 1 | 1 |
 | 2026-11-09 | 7/7 | 23 | 16 | 2 | 2 |
 | 2026-11-02 | 7/7 | 5 | 4 | 0 | 0 |
